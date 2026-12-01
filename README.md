@@ -1,26 +1,26 @@
-# 🚀 Swiggy Delivery Time Prediction using ANN
+# Swiggy Delivery Time Prediction using ANN
 
-## 📌 Project Overview
+## Project Overview
 This project predicts food delivery time using Artificial Neural Networks (ANN).
 
-## 🧠 Model Used
+## Model Used
 - Artificial Neural Network (ANN)
 
-## 📊 Features
+## Features
 - Distance
 - Weather
 - Traffic
 - Order time
 - Delivery partner rating
 
-## ⚙️ Tech Stack
+## Tech Stack
 - Python
 - Pandas
 - Scikit-learn
 - TensorFlow / Keras
 - Streamlit
 
-## 🎯 Output
+## Output
 Accurate prediction of delivery time based on real-world factors.
 
 
